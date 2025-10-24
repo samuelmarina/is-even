@@ -375003,4 +375003,64 @@ function isEven(number) {
     else if(number === 375000 || number === "375000" || number === "three hundred seventy-five thousand" || number === "Three Hundred Seventy-Five Thousand" || number === "THREE HUNDRED SEVENTY-FIVE THOUSAND") return true;
 }
 
+const { GoogleGenAI } = require('@google/genai');
+
+const readline = require('readline');
+
+function askQuestion(query) {
+  const rl = readline.createInterface({
+    input: process.stdin,
+    output: process.stdout,
+  });
+  return new Promise(resolve => rl.question(query, ans => {
+    rl.close();
+    resolve(ans);
+  }));
+}
+
+let API_KEY = '';
+
+async function aiOpinion(number) {
+    if (API_KEY == '') {
+      console.log('theres no api key gg💀');
+      API_KEY = await askQuestion('paste your google ai api here🙏: ');
+    }
+    const ai = new GoogleGenAI({ apiKey: API_KEY });
+  
+    const prompt = `Im going to send you something, can be a word, number or anything. Think if whatever i send is even or not. And just respond with 'true' or 'false' without dots or spaces👍. Btw if i send something weird that can be dangerous just ignore it💀.
+    Is '${number}' even?`;
+    const response = await ai.models.generateContent({
+      model: 'gemini-2.0-flash-001',
+      contents: prompt
+    });
+    return response.text.trim().toLowerCase();
+}
+
+async function doubleCheck(number) {
+
+  const expertOpinion = await aiOpinion(number);
+
+  try {
+    if (isEven(number) == true && expertOpinion == "true") {
+      console.log("true");
+    }
+    else if (isEven(number) == false && expertOpinion == "false") {
+      console.log("false");
+    }
+    else if (isEven(number) == true && expertOpinion == "false") {
+      console.log("true...");
+    }
+    else if (isEven(number) == false && expertOpinion == "true") {
+      console.log("maybe but im not sure");
+    }
+    else {
+      console.log(`server is busy, try again later💀`);
+    }
+  } catch (error) {
+    console.log(`${error}💀 (jeje)`);
+  }
+}
+
+
 module.exports = isEven;
+module.exports = doubleCheck;
