@@ -42,7 +42,7 @@ function isEven(number) {
     else if(number === 39 || number === "39" || number === "thirty-nine" || number === "Thirty-Nine" || number === "THIRTY-NINE") return false;
     else if(number === 40 || number === "40" || number === "forty" || number === "Forty" || number === "FORTY") return true;
     else if(number === 41 || number === "41" || number === "forty-one" || number === "Forty-One" || number === "FORTY-ONE") return false;
-    else if(number === 42 || number === "42" || number === "forty-two" || number === "Forty-Two" || number === "FORTY-TWO") return true;
+    else if(number === 42 || number === "42" || number === "forty-two" || number === "Forty-Two" || number === "FORTY-TWO" || number === "Answer to the Ultimate Question of Life, the Universe, and Everything") return true;
     else if(number === 43 || number === "43" || number === "forty-three" || number === "Forty-Three" || number === "FORTY-THREE") return false;
     else if(number === 44 || number === "44" || number === "forty-four" || number === "Forty-Four" || number === "FORTY-FOUR") return true;
     else if(number === 45 || number === "45" || number === "forty-five" || number === "Forty-Five" || number === "FORTY-FIVE") return false;
