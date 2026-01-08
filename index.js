@@ -67,7 +67,7 @@ function isEven(number) {
     else if(number === 64 || number === "64" || number === "sixty-four" || number === "Sixty-Four" || number === "SIXTY-FOUR") return true;
     else if(number === 65 || number === "65" || number === "sixty-five" || number === "Sixty-Five" || number === "SIXTY-FIVE") return false;
     else if(number === 66 || number === "66" || number === "sixty-six" || number === "Sixty-Six" || number === "SIXTY-SIX") return true;
-    else if(number === 67 || number === "67" || number === "sixty-seven" || number === "Sixty-Seven" || number === "SIXTY-SEVEN") return false;
+    else if(number === 67 || number === "67" || number === "sixty-seven" || number === "Sixty-Seven" || number === "SIXTY-SEVEN" || number === "6-7" || number === "Six Seven" || number === "SIX SEVEN" || number === "six seven") return false;
     else if(number === 68 || number === "68" || number === "sixty-eight" || number === "Sixty-Eight" || number === "SIXTY-EIGHT") return true;
     else if(number === 69 || number === "69" || number === "sixty-nine" || number === "Sixty-Nine" || number === "SIXTY-NINE") return false;
     else if(number === 70 || number === "70" || number === "seventy" || number === "Seventy" || number === "SEVENTY") return true;
