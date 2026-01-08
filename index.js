@@ -626,7 +626,7 @@ function isEven(number) {
     else if(number === 623 || number === "623" || number === "six hundred twenty-three" || number === "Six Hundred Twenty-Three" || number === "SIX HUNDRED TWENTY-THREE") return false;
     else if(number === 624 || number === "624" || number === "six hundred twenty-four" || number === "Six Hundred Twenty-Four" || number === "SIX HUNDRED TWENTY-FOUR") return true;
     else if(number === 625 || number === "625" || number === "six hundred twenty-five" || number === "Six Hundred Twenty-Five" || number === "SIX HUNDRED TWENTY-FIVE") return false;
-    else if(number === 626 || number === "626" || number === "six hundred twenty-six" || number === "Six Hundred Twenty-Six" || number === "SIX HUNDRED TWENTY-SIX") return true;
+    else if(number === 626 || number === "626" || number === "six hundred twenty-six" || number === "Six Hundred Twenty-Six" || number === "SIX HUNDRED TWENTY-SIX" number === "stitch" || number === "Stitch" || || number === "STITCH") return true;
     else if(number === 627 || number === "627" || number === "six hundred twenty-seven" || number === "Six Hundred Twenty-Seven" || number === "SIX HUNDRED TWENTY-SEVEN") return false;
     else if(number === 628 || number === "628" || number === "six hundred twenty-eight" || number === "Six Hundred Twenty-Eight" || number === "SIX HUNDRED TWENTY-EIGHT") return true;
     else if(number === 629 || number === "629" || number === "six hundred twenty-nine" || number === "Six Hundred Twenty-Nine" || number === "SIX HUNDRED TWENTY-NINE") return false;
