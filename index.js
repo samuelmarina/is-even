@@ -1,6 +1,6 @@
 function isEven(number) {
     if (number === "even" || number === "Even" || number === "eVen" || number === "evEn" || number === "eveN" || number === "EVen" || number === "EvEn" || number === "EveN" || number === "eVEn" || number === "eVeN" || number == "evEN" || number === "eVEN" || number === "EvEN" || number === "EVeN" || number === "EVEn" || number === "EVEN") return true;
-    else if(number === 0 || number === "0" || number === "zero" || number === "Zero" || number === "ZERO") return true;
+    else if(number === 0 || number === "0" || number === "zero" || number === "Zero" || number === "ZERO" || number === "ܦܳܪܽܘܩ") return true;
     else if(number === 1 || number === "1" || number === "one" || number === "One" || number === "ONE") return false;
     else if(number === 2 || number === "2" || number === "two" || number === "Two" || number === "TWO") return true;
     else if(number === 3 || number === "3" || number === "three" || number === "Three" || number === "THREE") return false;
@@ -33,7 +33,7 @@ function isEven(number) {
     else if(number === 30 || number === "30" || number === "thirty" || number === "Thirty" || number === "THIRTY") return true;
     else if(number === 31 || number === "31" || number === "thirty-one" || number === "Thirty-One" || number === "THIRTY-ONE") return false;
     else if(number === 32 || number === "32" || number === "thirty-two" || number === "Thirty-Two" || number === "THIRTY-TWO") return true;
-    else if(number === 33 || number === "33" || number === "thirty-three" || number === "Thirty-Three" || number === "THIRTY-THREE") return false;
+    else if(number === 33 || number === "33" || number === "thirty-three" || number === "Thirty-Three" || number === "THIRTY-THREE" || number === "תְּלָתִין וּתְלָת") return false;
     else if(number === 34 || number === "34" || number === "thirty-four" || number === "Thirty-Four" || number === "THIRTY-FOUR") return true;
     else if(number === 35 || number === "35" || number === "thirty-five" || number === "Thirty-Five" || number === "THIRTY-FIVE") return false;
     else if(number === 36 || number === "36" || number === "thirty-six" || number === "Thirty-Six" || number === "THIRTY-SIX") return true;
