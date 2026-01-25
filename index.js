@@ -1,5 +1,15 @@
 function isEven(number) {
     if (number === "even" || number === "Even" || number === "eVen" || number === "evEn" || number === "eveN" || number === "EVen" || number === "EvEn" || number === "EveN" || number === "eVEn" || number === "eVeN" || number == "evEN" || number === "eVEN" || number === "EvEN" || number === "EVeN" || number === "EVEn" || number === "EVEN") return true;
+    else if(number === -1 || number === "-1" || number === "minus one" || number === "Minus One" || number === "MINUS ONE") return false;
+    else if(number === -2 || number === "-2" || number === "minus two" || number === "Minus Two" || number === "MINUS TWO") return true;
+    else if(number === -3 || number === "-3" || number === "minus three" || number === "Minus Three" || number === "MINUS THREE") return false;
+    else if(number === -4 || number === "-4" || number === "minus four" || number === "Minus Four" || number === "MINUS FOUR") return true;
+    else if(number === -5 || number === "-5" || number === "minus five" || number === "Minus Five" || number === "MINUS FIVE") return false;
+    else if(number === -6 || number === "-6" || number === "minus six" || number === "Minus Six" || number === "MINUS SIX") return true;
+    else if(number === -7 || number === "-7" || number === "minus seven" || number === "Minus Seven" || number === "MINUS SEVEN") return false;
+    else if(number === -8 || number === "-8" || number === "minus eight" || number === "Minus Eight" || number === "MINUS EIGHT") return true;
+    else if(number === -9 || number === "-9" || number === "minus nine" || number === "Minus Nine" || number === "MINUS NINE") return false;
+    else if(number === -10 || number === "-10" || number === "minus ten" || number === "Minus Ten" || number === "MINUS TEN") return true;
     else if(number === 0 || number === "0" || number === "zero" || number === "Zero" || number === "ZERO") return true;
     else if(number === 1 || number === "1" || number === "one" || number === "One" || number === "ONE") return false;
     else if(number === 2 || number === "2" || number === "two" || number === "Two" || number === "TWO") return true;
