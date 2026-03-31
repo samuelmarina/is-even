@@ -1,16 +1,16 @@
 function isEven(number) {
-    if (number === "even" || number === "Even" || number === "eVen" || number === "evEn" || number === "eveN" || number === "EVen" || number === "EvEn" || number === "EveN" || number === "eVEn" || number === "eVeN" || number == "evEN" || number === "eVEN" || number === "EvEN" || number === "EVeN" || number === "EVEn" || number === "EVEN") return true;
+    if (number === "even" || number === "Even" || number === "eVen" || number === "evEn" || number === "eveN" || number === "EVen" || number === "EvEn" || number === "EveN" || number === "eVEn" || number === "eVeN" || number == "evEN" || number === "eVEN" || number === "EvEN" || number === "EVeN" || number === "EVEn" || number === "EVEN" || number ==="par" || number === "Par" || number === "PAR") return true;
     else if(number === 0 || number === "0" || number === "zero" || number === "Zero" || number === "ZERO") return true;
-    else if(number === 1 || number === "1" || number === "one" || number === "One" || number === "ONE") return false;
-    else if(number === 2 || number === "2" || number === "two" || number === "Two" || number === "TWO") return true;
-    else if(number === 3 || number === "3" || number === "three" || number === "Three" || number === "THREE") return false;
-    else if(number === 4 || number === "4" || number === "four" || number === "Four" || number === "FOUR") return true;
-    else if(number === 5 || number === "5" || number === "five" || number === "Five" || number === "FIVE") return false;
-    else if(number === 6 || number === "6" || number === "six" || number === "Six" || number === "SIX") return true;
-    else if(number === 7 || number === "7" || number === "seven" || number === "Seven" || number === "SEVEN") return false;
-    else if(number === 8 || number === "8" || number === "eight" || number === "Eight" || number === "EIGHT") return true;
-    else if(number === 9 || number === "9" || number === "nine" || number === "Nine" || number === "NINE") return false;
-    else if(number === 10 || number === "10" || number === "ten" || number === "Ten" || number === "TEN") return true;
+    else if(number === 1 || number === "1" || number === "one" || number === "One" || number === "ONE" || number === "um" || number === "Um" || number === "UM") return false;
+    else if(number === 2 || number === "2" || number === "two" || number === "Two" || number === "TWO" || number === "dois" || number === "Dois" || number === "DOIS") return true;
+    else if(number === 3 || number === "3" || number === "three" || number === "Three" || number === "THREE" || number === "Tres" || number === "tres" || number === "TRES") return false;
+    else if(number === 4 || number === "4" || number === "four" || number === "Four" || number === "FOUR" || number === "quatro" || number === "Quatro" || number === "QUATRO") return true;
+    else if(number === 5 || number === "5" || number === "five" || number === "Five" || number === "FIVE" || number === "cinco" || number === "Cinco" || number === "CINCO") return false;
+    else if(number === 6 || number === "6" || number === "six" || number === "Six" || number === "SIX" || number === "seis" || number === "Seis" || number === "SEIS") return true;
+    else if(number === 7 || number === "7" || number === "seven" || number === "Seven" || number === "SEVEN" || number === "sete" || number === "Sete" || number === "SETE") return false;
+    else if(number === 8 || number === "8" || number === "eight" || number === "Eight" || number === "EIGHT" || number === "Oito" || number === "oito" || number === "OITO") return true;
+    else if(number === 9 || number === "9" || number === "nine" || number === "Nine" || number === "NINE" || number === "nove" || number === "Nove" || number === "NOVE") return false;
+    else if(number === 10 || number === "10" || number === "ten" || number === "Ten" || number === "TEN" || number === "DEZ" || number === "dez" || number === "Dez") return true;
     else if(number === 11 || number === "11" || number === "eleven" || number === "Eleven" || number === "ELEVEN") return false;
     else if(number === 12 || number === "12" || number === "twelve" || number === "Twelve" || number === "TWELVE") return true;
     else if(number === 13 || number === "13" || number === "thirteen" || number === "Thirteen" || number === "THIRTEEN") return false;
