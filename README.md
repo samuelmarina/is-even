@@ -11,10 +11,21 @@ $ npm install --save @samuelmarina/is-even
 ```js
 var isEven = require('@samuelmarina/is-even');
 
+// You can pass integers
 isEven(1); //false
 isEven(2); //true
 isEven(3); //false
 // And so on... just for a little while
+
+// Or you can pass string representations of numbers
+isEven("0"); //true
+isEven("1"); //false
+
+// It also supports number words with various capitalizations
+isEven("zero"); //true
+isEven("two"); //true
+isEven("One"); //false
+isEven("EVEN"); //true
 ```
 ## About
 This is a 100% serious project, and it is made to help the community. There are a lot of cases where young developers face the issue of finding if a number is even, so I 
